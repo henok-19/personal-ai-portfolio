@@ -24,3 +24,9 @@ private_data/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Test coverage artifacts
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml

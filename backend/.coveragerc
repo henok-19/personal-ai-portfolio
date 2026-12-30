@@ -1,0 +1,19 @@
+[run]
+source = app
+branch = True
+
+omit =
+    */__init__.py
+
+[report]
+show_missing = True
+skip_empty = True
+precision = 2
+fail_under = 90
+
+[html]
+directory = htmlcov
+title = Personal AI Portfolio - Backend Coverage
+
+[xml]
+output = coverage.xml
